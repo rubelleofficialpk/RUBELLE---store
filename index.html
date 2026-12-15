@@ -554,35 +554,6 @@ order.addEventListener("click",(event)=>{
 
   const message = `Hi RUBELLE! I'd like to order ${product.name} (Rs. ${product.price})${selectedColor ? " in " + selectedColor + " colour" : ""}. Please share the order details.`;
 
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    event.preventDefault();
-    navigator.clipboard.writeText(message)
-      .then(()=>{
-        alert("Order message copied! Paste it into our Instagram DM.");
-        window.open(instagram,"_blank");
-      })
-      .catch(()=>{
-        window.open(instagram,"_blank");
-      });
-  }
-});
-
-card.appendChild(order);
-list.appendChild(card);
-});
-</script>
-
-</body>
-</html>
-
-  if(product.colors && !selectedColor){
-    event.preventDefault();
-    alert("Please select your preferred colour first.");
-    return;
-  }
-
-  const message = `Hi RUBELLE! I'd like to order ${product.name} (Rs. ${product.price})${selectedColor ? " in " + selectedColor + " colour" : ""}. Please share the order details.`;
-
   order.href = instagram;
 order.addEventListener("click",()=>{
   navigator.clipboard.writeText(message);
@@ -596,3 +567,5 @@ order.addEventListener("click",()=>{
 
 </body>
 </html>
+
+  
