@@ -545,12 +545,16 @@ products.forEach((product,index)=>{
   order.textContent="Order via Instagram DM";
 
   order.addEventListener("click",(event)=>{
-    if(product.colors && !selectedColor){
-      event.preventDefault();
-      alert("Please select your preferred colour first.");
-      return;
-    }
-  });
+  if(product.colors && !selectedColor){
+    event.preventDefault();
+    alert("Please select your preferred colour first.");
+    return;
+  }
+
+  const message = `Hi RUBELLE! I'd like to order ${product.name} (Rs. ${product.price})${selectedColor ? " in " + selectedColor + " colour" : ""}. Please share the order details.`;
+
+  order.href = `https://ig.me/m/rubelle.jewels?text=${encodeURIComponent(message)}`;
+});
 
   card.appendChild(order);
   list.appendChild(card);
