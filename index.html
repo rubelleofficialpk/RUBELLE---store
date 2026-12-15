@@ -553,7 +553,10 @@ products.forEach((product,index)=>{
 
   const message = `Hi RUBELLE! I'd like to order ${product.name} (Rs. ${product.price})${selectedColor ? " in " + selectedColor + " colour" : ""}. Please share the order details.`;
 
-  order.href = `https://ig.me/m/rubelle.jewels?text=${encodeURIComponent(message)}`;
+  order.href = instagram;
+order.addEventListener("click",()=>{
+  navigator.clipboard.writeText(message);
+  alert("Order message copied! Paste it into our Instagram DM.");
 });
 
   card.appendChild(order);
