@@ -1,61 +1,561 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RUBELLE — Jewelry, with a little romance</title>
-<meta name="description" content="Discover RUBELLE jewelry. Wedding-season jhumkas and timeless pieces, delivered across Pakistan.">
+<meta name="description" content="Discover beautiful jhumkas at RUBELLE. Free nationwide delivery across Pakistan during our 12.12 offer.">
+
 <style>
-:root{--cream:#fbf5ef;--blush:#ead7d0;--wine:#641d32;--ink:#2b171b;--gold:#b18a5b;--white:#fffdfb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
-a{color:inherit;text-decoration:none}.announcement{background:var(--wine);color:#fff;text-align:center;padding:10px 14px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
-header{display:flex;align-items:center;justify-content:space-between;padding:22px 7%;border-bottom:1px solid #eadbd4;background:rgba(251,245,239,.94)}
-.logo{font-size:29px;letter-spacing:8px;color:var(--wine);font-weight:500}.nav{display:flex;gap:26px;font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}.nav a:hover{color:var(--gold)}
-.hero{min-height:540px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:70px 8%;gap:50px;background:linear-gradient(120deg,#fbf5ef,#f1e2dc)}
-.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(42px,6vw,78px);font-weight:400;line-height:1.02;margin:20px 0;color:var(--wine)}.hero p{font-size:18px;line-height:1.7;max-width:460px;color:#624b4e}
-.btn{display:inline-block;background:var(--wine);color:white;padding:15px 25px;margin-top:18px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--wine}.btn:hover{background:#451323}
-.hero-art{min-height:390px;display:flex;align-items:center;justify-content:center;position:relative;background:#e5cfc6;border-radius:48% 48% 5px 5px;overflow:hidden}
-.hero-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #b68a76;border-radius:50%;top:45px}
-hero-art img{max-width:100%}.jewel{font-size:140px;filter:drop-shadow(0 18px 14px #9a756866);z-index:1}
-.note{position:absolute;bottom:25px;letter-spacing:3px;font:10px Arial,sans-serif;color:#6a3a42}
-section{padding:75px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font-weight:400;font-size:38px;color:var(--wine);margin:12px 0}.section-head p{color:#826c6c;font-size:15px}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fffaf6;padding:14px;border:1px solid #efe1d9}.product-image{height:250px;background:linear-gradient(145deg,#f1e1d9,#dfc4b9);display:flex;align-items:center;justify-content:center;font-size:82px;color:#8b5d50}.product h3{font-size:20px;font-weight:400;margin:17px 0 7px}.product p{font:12px Arial,sans-serif;color:#8a7272;line-height:1.6}.price{font:14px Arial,sans-serif;color:var(--wine);margin:12px 0}.order{font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid var(--wine);padding-bottom:5px}
-.banner{background:var(--wine);color:#fff;text-align:center;padding:58px 20px}.banner h2{font-size:42px;font-weight:400;margin:10px}.banner p{font:13px Arial,sans-serif;letter-spacing:1px;line-height:1.8}.banner .btn{background:var(--cream);color:var(--wine);border-color:var(--cream)}
-.about{text-align:center;max-width:760px;margin:auto}.about h2{font-size:36px;font-weight:400;color:var(--wine)}.about p{line-height:1.9;color:#765f61}
-footer{background:#f0e2db;padding:35px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.foot-logo{letter-spacing:6px;color:var(--wine);font-size:23px}.foot-small{font:11px Arial,sans-serif;color:#765f61;line-height:1.8}
-@media(max-width:760px){header{padding:18px 5%;flex-direction:column;gap:18px}.logo{font-size:25px}.nav{gap:15px;font-size:10px}.hero{grid-template-columns:1fr;padding:48px 7%;gap:30px}.hero-art{min-height:300px}.jewel{font-size:110px}.products{grid-template-columns:1fr 1fr}.product-image{height:180px}section{padding:55px 5%}}
-@media(max-width:440px){.products{grid-template-columns:1fr}.product-image{height:230px}.nav{gap:11px}}
+:root {
+  --cream:#fbf5ef;
+  --blush:#ead7d0;
+  --wine:#641d32;
+  --ink:#2b171b;
+  --gold:#b18a5b;
+  --white:#fffdfb;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+}
+a {color:inherit;text-decoration:none}
+
+.announcement {
+  background:var(--wine);
+  color:white;
+  text-align:center;
+  padding:11px;
+  font:11px Arial,sans-serif;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 7%;
+  border-bottom:1px solid #eadbd4;
+}
+.logo {
+  font-size:29px;
+  letter-spacing:8px;
+  color:var(--wine);
+}
+.nav {
+  display:flex;
+  gap:25px;
+  font:11px Arial,sans-serif;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+.hero {
+  min-height:490px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:35px;
+  padding:65px 8%;
+  background:linear-gradient(120deg,#fbf5ef,#f1e2dc);
+}
+.eyebrow {
+  font:11px Arial,sans-serif;
+  letter-spacing:3px;
+  color:var(--gold);
+  text-transform:uppercase;
+}
+h1 {
+  font-size:clamp(43px,6vw,75px);
+  font-weight:400;
+  line-height:1.05;
+  color:var(--wine);
+  margin:20px 0;
+}
+.hero p {
+  line-height:1.8;
+  color:#624b4e;
+  max-width:440px;
+}
+.btn {
+  display:inline-block;
+  background:var(--wine);
+  color:white;
+  padding:15px 24px;
+  margin-top:18px;
+  font:11px Arial,sans-serif;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  border:1px solid var(--wine);
+}
+.hero-art {
+  min-height:350px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:#e5cfc6;
+  border-radius:48% 48% 5px 5px;
+  text-align:center;
+}
+.hero-art .symbol {
+  font-size:120px;
+  color:var(--wine);
+}
+.hero-art p {
+  letter-spacing:3px;
+  font-size:10px;
+  color:#6a3a42;
+}
+section {padding:70px 7%}
+.section-head {
+  text-align:center;
+  margin-bottom:40px;
+}
+.section-head h2 {
+  font-size:38px;
+  font-weight:400;
+  color:var(--wine);
+}
+.section-head p {color:#826c6c}
+
+.products {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+}
+.product {
+  background:#fffaf6;
+  padding:13px;
+  border:1px solid #efe1d9;
+  min-width:0;
+}
+.product-main {
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  background:#f1e1d9;
+  display:block;
+}
+.thumbnails {
+  display:flex;
+  gap:7px;
+  margin-top:9px;
+  overflow-x:auto;
+}
+.thumbnails img {
+  width:57px;
+  height:57px;
+  object-fit:cover;
+  cursor:pointer;
+  border:1px solid #eadbd4;
+}
+.product h3 {
+  font-size:19px;
+  font-weight:400;
+  margin:17px 0 8px;
+}
+.product-description {
+  font:12px Arial,sans-serif;
+  color:#8a7272;
+  line-height:1.7;
+}
+.price {
+  font:15px Arial,sans-serif;
+  color:var(--wine);
+  margin:15px 0;
+  font-weight:bold;
+}
+select {
+  width:100%;
+  padding:11px;
+  background:white;
+  border:1px solid #d9c5bd;
+  color:var(--ink);
+  margin:8px 0;
+}
+.order {
+  display:block;
+  text-align:center;
+  background:var(--wine);
+  color:white;
+  padding:13px;
+  font:11px Arial,sans-serif;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-top:12px;
+}
+.order:hover,.btn:hover {background:#451323}
+
+.offer {
+  background:var(--wine);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+.offer h2 {
+  font-size:42px;
+  font-weight:400;
+  margin:15px;
+}
+.offer p {
+  font:13px Arial,sans-serif;
+  line-height:1.9;
+  letter-spacing:1px;
+}
+.about {
+  text-align:center;
+  max-width:750px;
+  margin:auto;
+}
+.about h2 {
+  font-size:36px;
+  font-weight:400;
+  color:var(--wine);
+}
+.about p {
+  line-height:1.9;
+  color:#765f61;
+}
+footer {
+  background:#f0e2db;
+  padding:35px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+.foot-logo {
+  letter-spacing:6px;
+  color:var(--wine);
+  font-size:23px;
+}
+.foot-small {
+  font:11px Arial,sans-serif;
+  color:#765f61;
+  line-height:1.8;
+}
+
+@media(max-width:760px) {
+  header {
+    flex-direction:column;
+    gap:17px;
+    padding:18px 5%;
+  }
+  .logo {font-size:25px}
+  .nav {gap:15px;font-size:10px}
+  .hero {
+    grid-template-columns:1fr;
+    padding:45px 7%;
+  }
+  .hero-art {min-height:260px}
+  .products {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .product-main {height:210px}
+  section {padding:50px 5%}
+}
+@media(max-width:480px) {
+  .products {grid-template-columns:1fr}
+  .product-main {height:300px}
+  .nav {gap:12px}
+}
 </style>
 </head>
+
 <body>
-<div class="announcement">Wedding season edit · Nationwide delivery across Pakistan</div>
+
+<div class="announcement">
+12.12 SPECIAL · FREE DELIVERY ACROSS PAKISTAN
+</div>
+
 <header>
   <a class="logo" href="#">RUBELLE</a>
-  <nav class="nav"><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#contact">Order</a></nav>
+  <nav class="nav">
+    <a href="#collection">Collection</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Order</a>
+  </nav>
 </header>
+
 <main>
+
 <section class="hero">
   <div>
     <div class="eyebrow">A little sparkle, a lot of love</div>
     <h1>Jewelry for<br>your lovely<br>moments.</h1>
-    <p>Meet our first collection of beautiful jhumkas and festive favorites—made to be part of your wedding-season memories.</p>
+    <p>
+      Discover our first edit of beautiful jhumkas.
+      Traditional details, timeless elegance and
+      a little romance in every piece.
+    </p>
     <a class="btn" href="#collection">Explore the collection</a>
   </div>
-  <div class="hero-art" aria-label="Decorative jewelry illustration"><div class="jewel">♕</div><div class="note">THE FIRST EDIT · RUBELLE</div></div>
-</section>
-<section id="collection">
-  <div class="section-head"><div class="eyebrow">The debut collection</div><h2>Our first pieces</h2><p>Find your festive favorite.</p></div>
-  <div class="products">
-    <article class="product"><div class="product-image">✧</div><h3>Classic Jhumkas</h3><p>Traditional charm for wedding-season celebrations.</p><div class="price">Price: add yours</div><a class="order" href="#contact">Enquire to order →</a></article>
-    <article class="product"><div class="product-image">❀</div><h3>Statement Jhumkas</h3><p>A little extra sparkle for your special look.</p><div class="price">Price: add yours</div><a class="order" href="#contact">Enquire to order →</a></article>
-    <article class="product"><div class="product-image">♡</div><h3>Everyday Elegance</h3><p>Delicate details, lovely from day to night.</p><div class="price">Price: add yours</div><a class="order" href="#contact">Enquire to order →</a></article>
+
+  <div class="hero-art">
+    <div class="symbol">♕</div>
+    <p>THE FIRST EDIT · RUBELLE</p>
   </div>
 </section>
-<div class="banner"><div class="eyebrow" style="color:#d8b991">A little gift from us</div><h2>Free delivery</h2><p>Enjoy complimentary delivery nationwide in Pakistan<br>during our 12.12 offer.</p><a class="btn" href="#contact">Shop via DM</a></div>
-<section id="about" class="about"><div class="eyebrow">Our little beginning</div><h2>Made for moments that matter.</h2><p>RUBELLE celebrates the beauty in getting dressed up, giving thoughtful gifts, and adding a little sparkle to everyday life. We're just getting started—and we're so glad you're here.</p></section>
-<section id="contact" class="about"><div class="eyebrow">Let's make it yours</div><h2>Ready to order?</h2><p>Send us a message on Instagram to check availability, prices, and delivery details.</p><a class="btn" href="https://instagram.com/REPLACE_WITH_YOUR_HANDLE" target="_blank" rel="noopener">Message RUBELLE on Instagram</a><p class="foot-small">Replace the Instagram link with your actual account handle before publishing.</p></section>
+
+<section id="collection">
+  <div class="section-head">
+    <div class="eyebrow">The debut collection</div>
+    <h2>Our Jhumka Collection</h2>
+    <p>Find the piece that feels like you.</p>
+  </div>
+
+  <div class="products" id="product-list"></div>
+</section>
+
+<div class="offer">
+  <div class="eyebrow" style="color:#d8b991">
+    A little gift from us
+  </div>
+  <h2>Free Delivery</h2>
+  <p>
+    12.12 SPECIAL OFFER<br>
+    On all orders across Pakistan.<br>
+    No additional delivery charges.
+  </p>
+</div>
+
+<section id="about" class="about">
+  <div class="eyebrow">Our little beginning</div>
+  <h2>Made for moments that matter.</h2>
+  <p>
+    RUBELLE celebrates the beauty of dressing up,
+    thoughtful gifting and adding a little sparkle
+    to everyday life.
+    We're just getting started, and we're so glad
+    you're here.
+  </p>
+</section>
+
+<section id="contact" class="about">
+  <div class="eyebrow">Let's make it yours</div>
+  <h2>Ready to order?</h2>
+  <p>
+    Found your favourite jhumkas?
+    Send us a DM on Instagram to place your order
+    and confirm availability.
+  </p>
+  <a class="btn"
+     href="https://www.instagram.com/rubelle.jewels/"
+     target="_blank"
+     rel="noopener">
+    Message RUBELLE on Instagram
+  </a>
+</section>
+
 </main>
-<footer><div class="foot-logo">RUBELLE</div><div class="foot-small">Jewelry, with a little romance.<br>Pakistan · Nationwide shipping</div><div class="foot-small">© RUBELLE 2026</div></footer>
+
+<footer>
+  <div class="foot-logo">RUBELLE</div>
+  <div class="foot-small">
+    Jewelry, with a little romance.<br>
+    Pakistan · Nationwide delivery
+  </div>
+  <div class="foot-small">
+    Instagram: @rubelle.jewels<br>
+    © RUBELLE 2026
+  </div>
+</footer>
+
+<script>
+const instagram = "https://www.instagram.com/rubelle.jewels/";
+
+const products = [
+  {
+    name:"Golden Crystal Jhumka",
+    price:799,
+    images:[
+      "1797360342167.jpg",
+      "1797360342508.jpg",
+      "1797360342667.jpg"
+    ],
+    description:"A golden statement with beautiful crystal details."
+  },
+  {
+    name:"Silver Plated Funky Jhumka",
+    price:799,
+    images:[
+      "1797360446550.jpg",
+      "1797360446734.jpg",
+      "1797360447007.jpg"
+    ],
+    description:"A playful silver-plated design for your festive looks."
+  },
+  {
+    name:"Golden Jhumka Earrings",
+    price:799,
+    images:[
+      "1797360696542.jpg",
+      "1797360696756.jpg",
+      "1797360697114.jpg"
+    ],
+    description:"Classic golden elegance for every occasion."
+  },
+  {
+    name:"Golden Pearl Jhumka",
+    price:999,
+    images:[
+      "1797360806298.jpg",
+      "1797360806186.jpg",
+      "1797360806038.jpg",
+      "1797360805876.jpg",
+      "1797360805675.jpg"
+    ],
+    description:"A graceful golden design with pearl detailing."
+  },
+  {
+    name:"Silver Plated Pearl Jhumka",
+    price:1500,
+    images:[
+      "1797365234554.jpg",
+      "1797365234908.jpg",
+      "1797365234720.jpg"
+    ],
+    description:"Elegant silver-plated jhumkas with pearl accents."
+  },
+  {
+    name:"Multicolor Funky Jhumka",
+    price:799,
+    images:[
+      "1797365613165.jpg",
+      "1797365613327.jpg",
+      "1797365613427.jpg"
+    ],
+    description:"Colourful, playful and full of personality."
+  },
+  {
+    name:"Kashmiri Oxidized Long Ghungharoo Jhumka",
+    price:1750,
+    images:[
+      "1797365865056.jpg",
+      "1797365865286.jpg",
+      "1797365865413.jpg",
+      "1797365865524.jpg"
+    ],
+    colors:["Golden","Silver"],
+    description:"A traditional Kashmiri-inspired oxidized design."
+  },
+  {
+    name:"Golden Jhumka with Crystal Tassels",
+    price:999,
+    images:[
+      "1797366366484.jpg",
+      "1797366366737.jpg",
+      "1797366366920.jpg"
+    ],
+    description:"Golden jhumkas finished with sparkling crystal tassels."
+  },
+  {
+    name:"Meenakari Design Gold Plated Afghani Set",
+    price:1599,
+    images:[
+      "1797367292337.jpg",
+      "1797367292519.jpg",
+      "1797367293094.jpg"
+    ],
+    colors:[
+      "Blue","Green","Pink","White",
+      "Yellow","Black","Brown","Multicolor (random)"
+    ],
+    description:"A colourful gold-plated Afghani set with beautiful Meenakari detailing."
+  }
+];
+
+const list = document.getElementById("product-list");
+
+products.forEach((product,index)=>{
+  const card=document.createElement("article");
+  card.className="product";
+
+  const main=document.createElement("img");
+  main.className="product-main";
+  main.src="images/"+product.images[0];
+  main.alt=product.name;
+  main.loading="lazy";
+  card.appendChild(main);
+
+  const thumbs=document.createElement("div");
+  thumbs.className="thumbnails";
+
+  product.images.forEach((photo)=>{
+    const thumb=document.createElement("img");
+    thumb.src="images/"+photo;
+    thumb.alt=product.name+" photo";
+    thumb.loading="lazy";
+    thumb.addEventListener("click",()=>{
+      main.src="images/"+photo;
+    });
+    thumbs.appendChild(thumb);
+  });
+
+  card.appendChild(thumbs);
+
+  const name=document.createElement("h3");
+  name.textContent=product.name;
+  card.appendChild(name);
+
+  const desc=document.createElement("p");
+  desc.className="product-description";
+  desc.textContent=product.description;
+  card.appendChild(desc);
+
+  const price=document.createElement("div");
+  price.className="price";
+  price.textContent="Rs. "+product.price.toLocaleString("en-PK");
+  card.appendChild(price);
+
+  let selectedColor="";
+
+  if(product.colors){
+    const select=document.createElement("select");
+    select.setAttribute("aria-label","Choose colour for "+product.name);
+
+    const initial=document.createElement("option");
+    initial.value="";
+    initial.textContent="Choose your colour";
+    select.appendChild(initial);
+
+    product.colors.forEach(color=>{
+      const option=document.createElement("option");
+      option.value=color;
+      option.textContent=color;
+      select.appendChild(option);
+    });
+
+    select.addEventListener("change",()=>{
+      selectedColor=select.value;
+    });
+
+    card.appendChild(select);
+  }
+
+  const order=document.createElement("a");
+  order.className="order";
+  order.href=instagram;
+  order.target="_blank";
+  order.rel="noopener";
+  order.textContent="Order via Instagram DM";
+
+  order.addEventListener("click",(event)=>{
+    if(product.colors && !selectedColor){
+      event.preventDefault();
+      alert("Please select your preferred colour first.");
+      return;
+    }
+  });
+
+  card.appendChild(order);
+  list.appendChild(card);
+});
+</script>
+
 </body>
 </html>
