@@ -496,5 +496,21 @@ footer {
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('.product').forEach(product => {
+  const mainImage = product.querySelector('.product-main');
+  const thumbnails = product.querySelectorAll('.thumbnails img');
+
+  thumbnails.forEach(thumbnail => {
+    thumbnail.style.cursor = 'pointer';
+
+    thumbnail.addEventListener('click', () => {
+      mainImage.src = thumbnail.src;
+      mainImage.alt = thumbnail.alt;
+    });
+  });
+});
+</script>
+
 </body>
 </html>
